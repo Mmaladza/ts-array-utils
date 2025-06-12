@@ -1,0 +1,15 @@
+{
+  "name": "ts-array-utils",
+  "version": "0.1.0",
+  "description": "TypeScript array utility functions",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules tests/test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "license": "MIT"
+}
